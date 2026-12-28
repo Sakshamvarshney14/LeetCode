@@ -100,4 +100,8 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0020-valid-parentheses) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
