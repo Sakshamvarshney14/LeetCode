@@ -28,3 +28,15 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 
 **GitHub:** [Sakshamvarshney14](https://github.com/Sakshamvarshney14)
 
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
