@@ -1,0 +1,30 @@
+# LeetCode
+
+# LeetCode Solutions 🚀
+
+This repository contains my solutions to various **LeetCode problems**, automatically synced using **LeetHub**.
+
+## 📌 About
+- Practicing Data Structures and Algorithms (DSA).
+- Improving problem-solving and coding skills.
+- Writing optimized and efficient solutions.
+- Consistently solving problems to strengthen my programming fundamentals.
+
+## 💻 Language
+- C++
+
+## 📂 Repository Structure
+Solutions are organized based on LeetCode problem categories and problem names.
+
+## 🔄 Auto Sync
+Solutions are automatically pushed to this repository using the LeetHub browser extension whenever I submit a solution on LeetCode.
+
+## 🎯 Goal
+To maintain a consistent coding practice, improve DSA concepts, and prepare for technical interviews and placements.
+
+---
+
+**Profile:** [LeetCode](https://leetcode.com/u/Saksham_Varshney/)
+
+**GitHub:** [Sakshamvarshney14](https://github.com/Sakshamvarshney14)
+
