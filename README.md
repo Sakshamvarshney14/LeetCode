@@ -70,12 +70,14 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0009-palindrome-number](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0050-powx-n) |
 ## Recursion
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0024-swap-nodes-in-pairs) |
+| [0050-powx-n](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0050-powx-n) |
 ## String
 |  |
 | ------- |
