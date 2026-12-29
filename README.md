@@ -43,6 +43,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0027-remove-element](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0046-permutations](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0046-permutations) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Hash Table
 |  |
@@ -125,4 +126,8 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
