@@ -45,6 +45,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0033-search-in-rotated-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0046-permutations](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0048-rotate-image) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Hash Table
 |  |
@@ -66,6 +67,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0007-reverse-integer](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0048-rotate-image) |
 ## Recursion
 |  |
 | ------- |
@@ -136,4 +138,8 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0047-permutations-ii) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
