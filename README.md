@@ -49,6 +49,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0054-spiral-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Hash Table
 |  |
@@ -153,6 +154,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0054-spiral-matrix) |
 ## Algorithm X
 |  |
 | ------- |
@@ -162,4 +164,8 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0053-maximum-subarray) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
