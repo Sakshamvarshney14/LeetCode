@@ -12,6 +12,7 @@ This repository contains my solutions to various **LeetCode problems**, automati
 
 ## 💻 Language
 - C++
+- MySqL
 
 ## 📂 Repository Structure
 Solutions are organized based on LeetCode problem categories and problem names.
