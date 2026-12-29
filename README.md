@@ -47,6 +47,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0047-permutations-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0051-n-queens) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Hash Table
 |  |
@@ -139,6 +140,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | ------- |
 | [0046-permutations](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0051-n-queens) |
 ## Sorting
 |  |
 | ------- |
@@ -148,4 +150,8 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0048-rotate-image) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
