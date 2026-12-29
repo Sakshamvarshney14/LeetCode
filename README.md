@@ -46,6 +46,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0046-permutations](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Hash Table
 |  |
@@ -53,6 +54,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0001-two-sum](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Linked List
 |  |
@@ -81,6 +83,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0013-roman-to-integer](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 ## Sliding Window
 |  |
 | ------- |
@@ -138,6 +141,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 ## Matrix
 |  |
 | ------- |
