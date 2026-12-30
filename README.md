@@ -90,6 +90,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0014-longest-common-prefix](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0058-length-of-last-word) |
 ## Sliding Window
 |  |
 | ------- |
