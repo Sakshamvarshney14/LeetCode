@@ -54,6 +54,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0066-plus-one](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Hash Table
 |  |
@@ -124,6 +125,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0027-remove-element](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0088-merge-sorted-array) |
 ## Greedy
 |  |
 | ------- |
@@ -167,6 +169,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0047-permutations-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0088-merge-sorted-array) |
 ## Matrix
 |  |
 | ------- |
