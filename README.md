@@ -52,6 +52,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0053-maximum-subarray](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Hash Table
 |  |
@@ -60,6 +61,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Linked List
 |  |
@@ -167,6 +169,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | ------- |
 | [0048-rotate-image](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0073-set-matrix-zeroes) |
 ## Algorithm X
 |  |
 | ------- |
