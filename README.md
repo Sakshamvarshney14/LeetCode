@@ -53,6 +53,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0054-spiral-matrix](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Hash Table
 |  |
@@ -122,6 +123,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0031-next-permutation) |
+| [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
 ## Greedy
 |  |
 | ------- |
@@ -164,6 +166,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0015-3sum](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
 ## Matrix
 |  |
 | ------- |
@@ -197,4 +200,12 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0070-climbing-stairs) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
