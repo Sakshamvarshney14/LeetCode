@@ -79,6 +79,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0066-plus-one](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0070-climbing-stairs) |
 ## Recursion
 |  |
 | ------- |
@@ -175,6 +176,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0070-climbing-stairs) |
 ## Simulation
 |  |
 | ------- |
@@ -188,4 +190,8 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0069-sqrtx) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
