@@ -163,6 +163,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0047-permutations-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0052-n-queens-ii) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -187,6 +188,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0070-climbing-stairs) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -216,6 +218,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -224,4 +227,9 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
 <!---LeetCode Topics End-->
