@@ -56,6 +56,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [3731-find-missing-elements](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3731-find-missing-elements) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Hash Table
 |  |
@@ -66,6 +67,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [3731-find-missing-elements](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3731-find-missing-elements) |
 ## Linked List
 |  |
 | ------- |
@@ -176,6 +178,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0088-merge-sorted-array) |
+| [3731-find-missing-elements](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3731-find-missing-elements) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Matrix
 |  |
