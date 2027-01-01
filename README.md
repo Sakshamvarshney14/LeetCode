@@ -239,11 +239,13 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0095-unique-binary-search-trees-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0099-recover-binary-search-tree](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0099-recover-binary-search-tree) |
+| [0100-same-tree](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0100-same-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0099-recover-binary-search-tree](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0099-recover-binary-search-tree) |
+| [0100-same-tree](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0100-same-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -251,6 +253,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0095-unique-binary-search-trees-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0099-recover-binary-search-tree](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0099-recover-binary-search-tree) |
+| [0100-same-tree](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0100-same-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -266,4 +269,8 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
