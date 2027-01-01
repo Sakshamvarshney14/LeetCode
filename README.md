@@ -111,6 +111,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0067-add-binary) |
+| [3110-score-of-a-string](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3110-score-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Sliding Window
 |  |
