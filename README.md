@@ -71,6 +71,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3731-find-missing-elements](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3731-find-missing-elements) |
 ## Linked List
 |  |
@@ -114,6 +115,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0067-add-binary) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3110-score-of-a-string](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3110-score-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Sliding Window
@@ -148,6 +150,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0011-container-with-most-water) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 ## Trie
 |  |
 | ------- |
@@ -192,6 +195,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0088-merge-sorted-array) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3024-type-of-triangle](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3024-type-of-triangle) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3731-find-missing-elements](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3731-find-missing-elements) |
@@ -278,6 +282,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 ## Counting Sort
 |  |
 | ------- |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Breadth-First Search
 |  |
