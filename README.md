@@ -57,6 +57,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [3024-type-of-triangle](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3024-type-of-triangle) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3379-transformed-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3379-transformed-array) |
 | [3731-find-missing-elements](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3731-find-missing-elements) |
@@ -91,6 +92,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0069-sqrtx](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0096-unique-binary-search-trees) |
+| [3024-type-of-triangle](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3024-type-of-triangle) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3783-mirror-distance-of-an-integer) |
@@ -190,6 +192,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0088-merge-sorted-array) |
+| [3024-type-of-triangle](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3024-type-of-triangle) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3731-find-missing-elements](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3731-find-missing-elements) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -284,4 +287,8 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
+## Polygons
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3024-type-of-triangle) |
 <!---LeetCode Topics End-->
