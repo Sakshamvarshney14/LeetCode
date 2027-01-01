@@ -72,6 +72,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3731-find-missing-elements](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3731-find-missing-elements) |
@@ -118,6 +119,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0067-add-binary) |
+| [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3110-score-of-a-string](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3110-score-of-a-string) |
@@ -201,6 +203,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0088-merge-sorted-array) |
+| [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3024-type-of-triangle](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3024-type-of-triangle) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
