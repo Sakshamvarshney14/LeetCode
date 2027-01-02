@@ -96,6 +96,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0069-sqrtx](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0096-unique-binary-search-trees) |
+| [2235-add-two-integers](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2235-add-two-integers) |
 | [2427-number-of-common-factors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2427-number-of-common-factors) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3024-type-of-triangle](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3024-type-of-triangle) |
