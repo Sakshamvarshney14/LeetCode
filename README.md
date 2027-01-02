@@ -288,6 +288,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0094-binary-tree-inorder-traversal](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0099-recover-binary-search-tree](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0100-same-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Sakshamvarshney14/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -318,6 +319,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0100-same-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Sakshamvarshney14/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Enumeration
 |  |
 | ------- |
@@ -337,4 +339,12 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2427-number-of-common-factors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2427-number-of-common-factors) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/Sakshamvarshney14/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/Sakshamvarshney14/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
