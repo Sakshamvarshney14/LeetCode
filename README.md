@@ -96,6 +96,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0069-sqrtx](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0096-unique-binary-search-trees) |
+| [2427-number-of-common-factors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2427-number-of-common-factors) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3024-type-of-triangle](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3024-type-of-triangle) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -287,6 +288,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 ## Number Theory
 |  |
 | ------- |
+| [2427-number-of-common-factors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2427-number-of-common-factors) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Counting Sort
@@ -301,9 +303,18 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 ## Enumeration
 |  |
 | ------- |
+| [2427-number-of-common-factors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2427-number-of-common-factors) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Polygons
 |  |
 | ------- |
 | [3024-type-of-triangle](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3024-type-of-triangle) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
