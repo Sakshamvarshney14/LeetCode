@@ -125,6 +125,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0067-add-binary) |
+| [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
