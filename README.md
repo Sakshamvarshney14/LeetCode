@@ -57,6 +57,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -125,6 +126,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0049-group-anagrams](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0067-add-binary) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -245,6 +247,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0067-add-binary) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3379-transformed-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3379-transformed-array) |
