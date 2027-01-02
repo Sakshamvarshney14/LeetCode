@@ -57,6 +57,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -101,6 +102,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0069-sqrtx](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0096-unique-binary-search-trees) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2235-add-two-integers) |
 | [2427-number-of-common-factors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2427-number-of-common-factors) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -303,6 +305,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 ## Number Theory
 |  |
 | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2427-number-of-common-factors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2427-number-of-common-factors) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -327,9 +330,11 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2427-number-of-common-factors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2427-number-of-common-factors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
