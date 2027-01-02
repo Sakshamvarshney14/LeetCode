@@ -57,6 +57,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0075-sort-colors](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -193,6 +194,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2100-find-good-days-to-rob-the-bank) |
 ## Backtracking
 |  |
 | ------- |
@@ -234,6 +236,7 @@ To maintain a consistent coding practice, improve DSA concepts, and prepare for 
 | [0070-climbing-stairs](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0070-climbing-stairs) |
 | [0095-unique-binary-search-trees-ii](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/Sakshamvarshney14/LeetCode/tree/master/0096-unique-binary-search-trees) |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/Sakshamvarshney14/LeetCode/tree/master/2100-find-good-days-to-rob-the-bank) |
 ## Simulation
 |  |
 | ------- |
